@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brotherhood Memories - voice</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Orbitron:wght@400;500;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="particles"></div>
+
+    <audio id="bgMusic" loop>
+        <source src="assets/background-music.mp3" type="audio/mpeg">
+    </audio>
+    <button id="musicToggle" class="music-toggle" title="Toggle Music">
+        <svg id="musicIcon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+        </svg>
+    </button>
+
+    <section id="voiceSection" class="section active">
+        <div class="small-alchemy-symbols">
+            <svg class="symbol symbol-1" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="45" fill="none" stroke="#FFD700" stroke-width="1" opacity="0.3" />
+                <circle cx="50" cy="50" r="30" fill="none" stroke="#C9A227" stroke-width="1" opacity="0.3" />
+            </svg>
+            <svg class="symbol symbol-2" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="45" fill="none" stroke="#FFD700" stroke-width="1" opacity="0.3" />
+                <line x1="50" y1="10" x2="50" y2="90" stroke="#C9A227" stroke-width="1" opacity="0.3" />
+                <line x1="10" y1="50" x2="90" y2="50" stroke="#C9A227" stroke-width="1" opacity="0.3" />
+            </svg>
+        </div>
+
+        <div class="content-container">
+            <h2 class="section-subtitle">Some things are easier to say through the heart.</h2>
+            <div class="audio-container">
+                <audio id="voiceMessage" controls>
+                    <source src="assets/voice-message.mp4" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+            <button class="cta-button glow-button" onclick="window.location.href='gallery.html'">ADUTHU NAMMA 
+                JOUNERY</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

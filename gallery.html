@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brotherhood Memories - gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Orbitron:wght@400;500;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="particles"></div>
+
+    <audio id="bgMusic" loop>
+        <source src="assets/background-music.mp3" type="audio/mpeg">
+    </audio>
+    <button id="musicToggle" class="music-toggle" title="Toggle Music">
+        <svg id="musicIcon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+        </svg>
+    </button>
+
+    <section id="gallerySection" class="section active">
+        <div class="content-container">
+            <h1 class="section-title">MY MEMORIES WITH YOU</h1>
+            <div class="photo-gallery">
+                <div class="photo-item" style="background-image: url('assets/photo1.jpeg');"></div>
+                <div class="photo-item" style="background-image: url('assets/photo2.jpeg');"></div>
+                <div class="photo-item" style="background-image: url('assets/photo3.jpeg');"></div>
+                <div class="photo-item" style="background-image: url('assets/photo4.jpeg');"></div>
+                <div class="photo-item" style="background-image: url('assets/photo5.jpeg');"></div>
+                <div class="photo-item" style="background-image: url('assets/photo6.jpeg');"></div>
+                <div class="photo-item" style="background-image: url('assets/photo7.jpeg');"></div>
+                <div class="photo-item" style="background-image: url('assets/photo8.jpeg');"></div>
+            </div>
+            <button class="cta-button glow-button" onclick="window.location.href='letter.html'">NEXT ENNANU PAARU</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

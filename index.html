@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brotherhood Memories - For Rishi Thalapathy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Orbitron:wght@400;500;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Particle Container -->
+    <div id="particles"></div>
+
+    <!-- Background Music Player -->
+    <audio id="bgMusic" loop>
+        <source src="assets/background-music.mp3" type="audio/mpeg">
+    </audio>
+    <button id="musicToggle" class="music-toggle" title="Toggle Music">
+        <svg id="musicIcon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+        </svg>
+    </button>
+
+    <!-- Section 1: Opening Screen (Transmutation Gate) -->
+    <section id="openingScreen" class="section">
+        <div class="alchemy-circle-container">
+            <svg class="alchemy-circle" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                <!-- Outer Circle -->
+                <circle cx="200" cy="200" r="190" fill="none" stroke="#FFD700" stroke-width="2" opacity="0.8" />
+                <circle cx="200" cy="200" r="180" fill="none" stroke="#C9A227" stroke-width="1" opacity="0.6" />
+
+                <!-- Middle Hexagram -->
+                <path d="M 200 20 L 265 110 L 245 190 L 200 220 L 155 190 L 135 110 Z" fill="none" stroke="#FFD700"
+                    stroke-width="2" opacity="0.7" />
+                <path d="M 200 380 L 135 290 L 155 210 L 200 180 L 245 210 L 265 290 Z" fill="none" stroke="#FFD700"
+                    stroke-width="2" opacity="0.7" />
+
+                <!-- Inner Circles -->
+                <circle cx="200" cy="200" r="120" fill="none" stroke="#FFD700" stroke-width="2" opacity="0.9" />
+                <circle cx="200" cy="200" r="110" fill="none" stroke="#C9A227" stroke-width="1" opacity="0.5" />
+
+                <!-- Cross -->
+                <line x1="200" y1="90" x2="200" y2="310" stroke="#FFD700" stroke-width="2" opacity="0.8" />
+                <line x1="90" y1="200" x2="310" y2="200" stroke="#FFD700" stroke-width="2" opacity="0.8" />
+
+                <!-- Alchemical Symbols -->
+                <circle cx="200" cy="90" r="8" fill="#FFD700" opacity="0.9" />
+                <circle cx="200" cy="310" r="8" fill="#FFD700" opacity="0.9" />
+                <circle cx="90" cy="200" r="8" fill="#FFD700" opacity="0.9" />
+                <circle cx="310" cy="200" r="8" fill="#FFD700" opacity="0.9" />
+
+                <!-- Center Circle -->
+                <circle cx="200" cy="200" r="30" fill="none" stroke="#DC143C" stroke-width="3" opacity="0.9" />
+                <circle cx="200" cy="200" r="20" fill="#8B0000" opacity="0.3" />
+
+                <!-- Rotating Elements -->
+                <g class="rotate-slow">
+                    <circle cx="200" cy="50" r="5" fill="#FFD700" />
+                    <circle cx="350" cy="200" r="5" fill="#FFD700" />
+                    <circle cx="200" cy="350" r="5" fill="#FFD700" />
+                    <circle cx="50" cy="200" r="5" fill="#FFD700" />
+                </g>
+
+                <g class="rotate-fast">
+                    <rect x="195" y="140" width="10" height="10" fill="#C9A227" opacity="0.7" />
+                    <rect x="250" y="195" width="10" height="10" fill="#C9A227" opacity="0.7" />
+                    <rect x="195" y="250" width="10" height="10" fill="#C9A227" opacity="0.7" />
+                    <rect x="140" y="195" width="10" height="10" fill="#C9A227" opacity="0.7" />
+                </g>
+            </svg>
+        </div>
+
+        <div class="quote-container">
+            <p class="quote fade-in" id="quote1">MK'S GIFT...</p>
+            <p class="quote fade-in" id="quote2">some bonds cannot be measured.</p>
+            <p class="quote fade-in" id="quote3">A small gift for my Anna, Rishi</p>
+            <p class="quote fade-in" id="quote4">I always there for my "Thalapathi"</p>
+            <button class="cta-button glow-button" onclick="window.location.href='video.html'">POLAMAA</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

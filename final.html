@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brotherhood Memories - final</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Orbitron:wght@400;500;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="particles"></div>
+
+    <audio id="bgMusic" loop>
+        <source src="assets/background-music.mp3" type="audio/mpeg">
+    </audio>
+    <button id="musicToggle" class="music-toggle" title="Toggle Music">
+        <svg id="musicIcon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+        </svg>
+    </button>
+
+    <section id="finalSection" class="section active">
+        <div class="alchemy-circle-container">
+            <svg class="alchemy-circle final-circle" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="200" cy="200" r="190" fill="none" stroke="#FFD700" stroke-width="3" opacity="0.9" />
+                <circle cx="200" cy="200" r="170" fill="none" stroke="#C9A227" stroke-width="2" opacity="0.7" />
+                <circle cx="200" cy="200" r="150" fill="none" stroke="#FFD700" stroke-width="2" opacity="0.8" />
+                <circle cx="200" cy="200" r="130" fill="none" stroke="#C9A227" stroke-width="1" opacity="0.6" />
+
+                <path
+                    d="M 200 70 L 240 150 L 330 150 L 260 210 L 290 290 L 200 240 L 110 290 L 140 210 L 70 150 L 160 150 Z"
+                    fill="none" stroke="#DC143C" stroke-width="2" opacity="0.8" />
+
+                <circle cx="200" cy="200" r="50" fill="#8B0000" opacity="0.4" />
+                <circle cx="200" cy="200" r="40" fill="none" stroke="#FFD700" stroke-width="3" opacity="1" />
+            </svg>
+        </div>
+
+        <div class="final-text-container">
+            <p class="final-quote fade-in" id="finalQuote1">"You don't have to forgive me. No matter what you decide to do from now on, l will love you always" - Itachi</p>
+            <p class="final-quote fade-in" id="finalQuote2">Always my Anna is My Hero/Villan/My second father</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
